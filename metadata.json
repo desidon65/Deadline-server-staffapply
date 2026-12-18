@@ -1,0 +1,6 @@
+{
+  "name": "Deadline | Indian – Staff Recruitment Portal",
+  "description": "Official Staff Application Portal for the Deadline | Indian Discord community. Apply for VC Moderator, Ticket Support Staff, or Chat Moderator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
